@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  height: 100vh;
+  justify-content: flex-start;
+  position: relative;
+  box-sizing: border-box;
+  font-family: 'Lobster', cursive;
+  background-repeat: no-repeat;
+  background-image: url(indexs.jpeg);
+  background-size: cover;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hotpink;
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+}
+
+.left {
+    color: white;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: black;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.countdown-section {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 110px 20px 30px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: clamp(2rem, 6vw, 5rem);
+    margin-bottom: 20px;
+}
+
+.year {
+    font-size: clamp(5rem, 12vw, 10rem);
+    color: whitesmoke;
+    font-weight: bold;
+    text-align: center;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    margin: 30px 0;
+    color: white;
+}
+
+.countdown div {
+    position: relative;
+    text-align: center;
+    width: 120px;
+    margin: 15px;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 500;
+}
+
+.countdown div::before {
+    position: absolute;
+    bottom: -35px;
+    left: 0;
+    width: 100%;
+    height: 35px;
+    font-size: 0.35em;
+    line-height: 35px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.countdown #day::before {
+    content: "Days";
+}
+
+.countdown #hour::before {
+    content: "Hours";
+}
+
+.countdown #minute::before {
+    content: "Minutes";
+}
+
+.countdown #second::before {
+    content: "Seconds";
+}
+
+.second {
+    color: hotpink;
+}
+
+.banner {
+  box-sizing: border-box;
+  background: #243b53;
+  color: white;
+  text-align: center;
+  padding: 12px 16px;
+  font-family: sans-serif;
+  font-size: x-large;
+  font-style: italic;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 44px;
+}
+
+.banner span {
+  color: hotpink;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .left {
+        font-size: 1.5rem;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar ul li a {
+        font-size: 13px;
+    }
+
+    .countdown-section {
+        padding-top: 150px;
+    }
+
+    .countdown div {
+        width: 75px;
+        margin: 10px;
+    }
+
+    .banner {
+        font-size: 15px;
+    }
+}

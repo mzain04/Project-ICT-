@@ -1,0 +1,118 @@
+.wishes {
+  background: #17172d;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.wishes h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.wishes h2 {
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.wishes p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.wish-btn {
+  display: inline-block;
+  background: #ff69b4;
+  color: white;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.wish-btn:hover {
+  background: white;
+  color: #ff69b4;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #17172d;
+}
+
+.wishes {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #17172d, #39204f);
+  color: white;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 50px 20px;
+}
+
+.video-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.video-section h1 {
+    color: #d4af37;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.video-section p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.video-section video {
+    width: 80%;
+    max-width: 850px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+video {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  body,
+  section,
+  div {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+}

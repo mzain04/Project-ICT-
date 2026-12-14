@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 38px;
+  background: whitesmoke;
+}
+
+.contact-form {
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 36px;
+}
+
+.form-group label {
+  font-size: 26px;
+  color: #45515a;
+  margin-bottom: 26px;
+}
+
+.form-group input {
+  height: 87px;
+  border: 1px solid #ccc;
+  background: #faf9f7;
+  padding: 15px;
+  font-size: 18px;
+  outline: none;
+}
+
+.form-row {
+  display: flex;
+  gap: 45px;
+}
+
+.form-group textarea {
+  height: 280px;
+  border: 1px solid #ccc;
+  background: #faf9f7;
+  padding: 15px;
+  font-size: 18px;
+  resize: both;
+  outline: none;
+}
+
+button {
+  width: 270px;
+  height: 72px;
+  border: 1px solid hotpink;
+  border-radius: 50px;
+  background: white;
+  color: hotpink;
+  font-size: 27px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: hotpink;
+  color: black;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+.form-row > div {
+  flex: 1;
+  
+}
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+  }
+}

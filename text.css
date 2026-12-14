@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1622;
+    color: white;
+    background-image: linear-gradient(rgba(10, 20, 35, 0.55), rgba(10, 20, 35, 0.55)), url("text.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.countdown-section {
+    text-align: center;
+    padding: 65px 15px 40px;
+}
+
+.countdown-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 15px;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.number {
+    color: hotpink;
+    width: 145px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.unit {
+    color: white;
+    width: 190px;
+    text-align: left;
+}
+
+.date {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.date span {
+    color: black;
+}
+
+.text-section {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.text-section p:first-child {
+    font-size: 25px;
+    color: black;
+}
+
+.text-section p span {
+    color: #ff2a2a;
+}
+
+.time-section {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.time-section p:first-child {
+    font-size: 25px;
+    line-height: 1.6;
+}
+
+.time-section span {
+    color: #8ab4f8;
+}
+
+.accuracy {
+    font-size: 20px;
+    margin-top: 15px;
+}
